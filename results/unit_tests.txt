@@ -1,0 +1,19 @@
+test_current_and_future_labels_do_not_change_past_features (test_history.TestHistory.test_current_and_future_labels_do_not_change_past_features) ... ok
+test_embargo_excludes_previous_day (test_history.TestHistory.test_embargo_excludes_previous_day) ... ok
+test_empty_past_has_no_global_target_prior (test_history.TestHistory.test_empty_past_has_no_global_target_prior) ... ok
+test_unseen_frequency_and_validation_not_fitted (test_history.TestHistory.test_unseen_frequency_and_validation_not_fitted) ... ok
+test_all_zero (test_metrics.TestMetric.test_all_zero) ... ok
+test_ideal (test_metrics.TestMetric.test_ideal) ... ok
+test_invalid (test_metrics.TestMetric.test_invalid) ... ok
+test_linear_gain (test_metrics.TestMetric.test_linear_gain) ... ok
+test_random_against_slow_reference (test_metrics.TestMetric.test_random_against_slow_reference) ... ok
+test_reverse (test_metrics.TestMetric.test_reverse) ... ok
+test_short (test_metrics.TestMetric.test_short) ... ok
+test_tie_lexicographic (test_metrics.TestMetric.test_tie_lexicographic) ... ok
+test_top10 (test_metrics.TestMetric.test_top10) ... ok
+test_zero_groups_excluded_and_equal_weight (test_metrics.TestMetric.test_zero_groups_excluded_and_equal_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.084s
+
+OK

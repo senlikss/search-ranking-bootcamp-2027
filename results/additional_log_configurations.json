@@ -1,0 +1,14 @@
+[
+  {
+    "name": "cat_position",
+    "kind": "cat_position",
+    "features": "enhanced",
+    "rounds": 750
+  },
+  {
+    "name": "cat_logpairwise",
+    "kind": "cat_logpairwise",
+    "features": "text_extended",
+    "rounds": 500
+  }
+]

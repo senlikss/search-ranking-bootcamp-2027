@@ -1,0 +1,94 @@
+[
+  {
+    "name": "logistic_raw",
+    "kind": "logistic",
+    "features": "raw"
+  },
+  {
+    "name": "lgb_raw",
+    "kind": "lgb_rank",
+    "features": "raw",
+    "rounds": 450,
+    "params": {
+      "num_leaves": 15
+    }
+  },
+  {
+    "name": "lgb_core",
+    "kind": "lgb_rank",
+    "features": "core",
+    "rounds": 650
+  },
+  {
+    "name": "lgb_enhanced",
+    "kind": "lgb_rank",
+    "features": "enhanced",
+    "rounds": 800
+  },
+  {
+    "name": "lgb_no_text",
+    "kind": "lgb_rank",
+    "features": "no_text",
+    "rounds": 650
+  },
+  {
+    "name": "lgb_no_history_user",
+    "kind": "lgb_rank",
+    "features": "no_user",
+    "rounds": 650
+  },
+  {
+    "name": "lgb_past",
+    "kind": "lgb_rank",
+    "features": "past",
+    "rounds": 750
+  },
+  {
+    "name": "cat_ndcg",
+    "kind": "cat_ndcg",
+    "features": "enhanced",
+    "rounds": 750
+  },
+  {
+    "name": "cat_softmax",
+    "kind": "cat_softmax",
+    "features": "enhanced",
+    "rounds": 550
+  },
+  {
+    "name": "cat_pairwise",
+    "kind": "cat_pairwise",
+    "features": "core",
+    "rounds": 300
+  },
+  {
+    "name": "xgb_rank",
+    "kind": "xgb_rank",
+    "features": "enhanced",
+    "rounds": 650
+  },
+  {
+    "name": "lgb_multiclass",
+    "kind": "lgb_multi",
+    "features": "enhanced",
+    "rounds": 550
+  },
+  {
+    "name": "lgb_two_binary",
+    "kind": "lgb_two_binary",
+    "features": "enhanced",
+    "rounds": 500
+  },
+  {
+    "name": "lgb_conditional",
+    "kind": "lgb_conditional",
+    "features": "enhanced",
+    "rounds": 450
+  },
+  {
+    "name": "lgb_regression",
+    "kind": "lgb_reg",
+    "features": "enhanced",
+    "rounds": 550
+  }
+]
