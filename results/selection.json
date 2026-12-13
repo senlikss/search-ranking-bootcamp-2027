@@ -1,0 +1,53 @@
+{
+  "development_folds": [
+    "day2",
+    "day3"
+  ],
+  "holdout_fold": "day4",
+  "components": [
+    {
+      "model": "cat_softmax_stem",
+      "normalization": "zscore",
+      "weight": 0.6
+    },
+    {
+      "model": "lgb_tuned",
+      "normalization": "zscore",
+      "weight": 0.4
+    }
+  ],
+  "development_ndcg10": [
+    0.30393636625693965,
+    0.2937334140443352
+  ],
+  "single_best": "cat_softmax_stem",
+  "single_best_scores": 0.29668578595290207,
+  "fixed_configurations": [
+    {
+      "name": "cat_softmax_stem",
+      "kind": "cat_softmax",
+      "features": "text_extended",
+      "rounds": 500,
+      "fixed_iterations": 267
+    },
+    {
+      "name": "lgb_tuned",
+      "kind": "lgb_rank",
+      "features": "enhanced",
+      "rounds": 800,
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.02747271071206167,
+        "min_data_in_leaf": 94,
+        "lambda_l2": 1.5805440333322551,
+        "lambda_l1": 0.1315990901889438,
+        "feature_fraction": 0.7363076924882563
+      },
+      "fixed_iterations": 122
+    }
+  ],
+  "selection_rule": "Weights and parameters fixed using only days 2 and 3. Day 4 is evaluated once without early stopping.",
+  "holdout_ndcg10": 0.2983694068488392,
+  "holdout_pctr_ndcg10": 0.26356361649932203,
+  "holdout_single_ndcg10": 0.2952243158085969
+}

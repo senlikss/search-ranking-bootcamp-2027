@@ -1,0 +1,14 @@
+[
+  {
+    "model": "cat_softmax_stem",
+    "rows": 512,
+    "max_abs_error": 0.0,
+    "reloaded_predictions_match": true
+  },
+  {
+    "model": "lgb_tuned",
+    "rows": 512,
+    "max_abs_error": 0.0,
+    "reloaded_predictions_match": true
+  }
+]

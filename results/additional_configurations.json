@@ -1,0 +1,59 @@
+[
+  {
+    "name": "cat_depth5",
+    "kind": "cat_ndcg",
+    "features": "enhanced",
+    "rounds": 750,
+    "params": {
+      "depth": 5,
+      "l2_leaf_reg": 10
+    }
+  },
+  {
+    "name": "cat_depth7",
+    "kind": "cat_ndcg",
+    "features": "enhanced",
+    "rounds": 750,
+    "params": {
+      "depth": 7,
+      "learning_rate": 0.04,
+      "l2_leaf_reg": 10
+    }
+  },
+  {
+    "name": "cat_stem",
+    "kind": "cat_ndcg",
+    "features": "text_extended",
+    "rounds": 750
+  },
+  {
+    "name": "cat_softmax_stem",
+    "kind": "cat_softmax",
+    "features": "text_extended",
+    "rounds": 500
+  },
+  {
+    "name": "cat_core",
+    "kind": "cat_ndcg",
+    "features": "core",
+    "rounds": 750
+  },
+  {
+    "name": "cat_no_text",
+    "kind": "cat_ndcg",
+    "features": "no_text",
+    "rounds": 750
+  },
+  {
+    "name": "cat_no_user",
+    "kind": "cat_ndcg",
+    "features": "no_user",
+    "rounds": 750
+  },
+  {
+    "name": "cat_no_recency",
+    "kind": "cat_ndcg",
+    "features": "no_recency",
+    "rounds": 750
+  }
+]

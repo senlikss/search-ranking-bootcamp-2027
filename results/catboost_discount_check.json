@@ -1,0 +1,9 @@
+{
+  "parameters": {
+    "default": "YetiRank:mode=NDCG;top=10;dcg_type=Base",
+    "position": "YetiRank:mode=NDCG;top=10;dcg_type=Base;dcg_denominator=Position",
+    "log": "YetiRank:mode=NDCG;top=10;dcg_type=Base;dcg_denominator=LogPosition"
+  },
+  "max_abs_default_vs_position": 1.015948106016436,
+  "max_abs_default_vs_log": 0.0
+}

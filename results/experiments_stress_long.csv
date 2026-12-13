@@ -1,0 +1,5 @@
+model,fold,features,ndcg10,seconds,iterations
+constant,day4_gap3,none,0.17777013967568733,0.0,0
+pctr,day4_gap3,none,0.26356361649932203,0.0,0
+cat_softmax_stem,day4_gap3,text_extended,0.294058249958865,205.66556154199498,267
+lgb_tuned,day4_gap3,enhanced,0.28068284058825177,2.6391458329962916,122

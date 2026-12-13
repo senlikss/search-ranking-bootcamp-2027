@@ -1,0 +1,40 @@
+[
+  {
+    "name": "cat_softmax_stem",
+    "kind": "cat_softmax",
+    "features": "text_extended",
+    "rounds": 500,
+    "fixed_iterations": 267
+  },
+  {
+    "name": "lgb_tuned",
+    "kind": "lgb_rank",
+    "features": "enhanced",
+    "rounds": 800,
+    "params": {
+      "num_leaves": 31,
+      "learning_rate": 0.02747271071206167,
+      "min_data_in_leaf": 94,
+      "lambda_l2": 1.5805440333322551,
+      "lambda_l1": 0.1315990901889438,
+      "feature_fraction": 0.7363076924882563
+    },
+    "fixed_iterations": 122
+  },
+  {
+    "name": "logistic_raw",
+    "kind": "logistic",
+    "features": "raw",
+    "fixed_iterations": 200
+  },
+  {
+    "name": "lgb_raw",
+    "kind": "lgb_rank",
+    "features": "raw",
+    "rounds": 450,
+    "params": {
+      "num_leaves": 15
+    },
+    "fixed_iterations": 20
+  }
+]

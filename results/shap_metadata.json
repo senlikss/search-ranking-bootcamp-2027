@@ -1,0 +1,7 @@
+{
+  "queries": 30,
+  "rows": 979,
+  "seed": 627,
+  "sample": "full test candidate lists, uniform random queries",
+  "centered_within_query": true
+}
