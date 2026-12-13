@@ -1,0 +1,15 @@
+{
+  "fold": "day4_gap3",
+  "ndcg10": 0.2934612917349973,
+  "pctr_ndcg10": 0.26356361649932203,
+  "train_days": [
+    0
+  ],
+  "embargo_days": [
+    1,
+    2,
+    3
+  ],
+  "validation_day": 4,
+  "selection_changed": false
+}

@@ -1,0 +1,16 @@
+{
+  "holdout_ndcg10": 0.2983694068488392,
+  "pctr_ndcg10": 0.26356361649932203,
+  "relative_improvement_percent": 13.205840324932216,
+  "paired_delta_95ci": [
+    0.02974131656514837,
+    0.04006837791811593
+  ],
+  "contact_recall10": 0.49216300940438873,
+  "pctr_contact_recall10": 0.48589341692789967,
+  "ensemble_vs_single_delta": 0.0031450910402423377,
+  "ensemble_vs_single_delta_95ci": [
+    0.0006758416284180892,
+    0.0057829664098257945
+  ]
+}

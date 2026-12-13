@@ -1,0 +1,11 @@
+{
+  "file": "submission-single.csv",
+  "rows": 979632,
+  "searches": 29368,
+  "top10_positions": 287393,
+  "finite_scores": true,
+  "exact_keys_and_order": true,
+  "roundtrip": true,
+  "sha256": "2cbc4321c62548821b5c856906e2a28b055b9a9d5a2f88e7348d939693617de8",
+  "packed_sha256": "57735d613c034551e6250b9ac197d3b183846ad3c8547a48ea745851f70077ad"
+}

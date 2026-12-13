@@ -1,0 +1,61 @@
+{
+  "source": "https://disk.yandex.ru/d/j5Z5loitHyjUjg",
+  "inputs": [
+    {
+      "name": "README.md",
+      "size": 4005,
+      "md5": "1b3e1155f865b9821823f7bfbe7757fc",
+      "sha256": "a733fffc7fd0964016a27b553f6e68333a9ed985ff22959cc418c15126982052"
+    },
+    {
+      "name": "pack_submission.py",
+      "size": 3964,
+      "md5": "d958de1c1c4da1e7064b9c0fce193a45",
+      "sha256": "ef7430f95e26cf49bfa2b3e3346b410b113682aaa3e2cd35d7c0bc249db5b927"
+    },
+    {
+      "name": "packed_sample_submission.csv",
+      "size": 3179,
+      "md5": "008b01516f6fd6b83c2fb4079153e621",
+      "sha256": "5370e9a405580e1f603dbbe0219df4daa8f5aef6fa02ba41663432e81ff91f98"
+    },
+    {
+      "name": "sample_submission.csv",
+      "size": 54859422,
+      "md5": "482a35c7497660df2536c4c68f0746c2",
+      "sha256": "37291996208cacd7c8b7f8f09b74b565c734730b31c10931d0a616ca73adda38"
+    },
+    {
+      "name": "test.csv.gz",
+      "size": 59062323,
+      "md5": "546e153c7d373927526cc909030bcce0",
+      "sha256": "77a09b9b08742985b896bce4761c7845cccf97dcf5a61f43bca470c36cefde48"
+    },
+    {
+      "name": "train.csv.gz",
+      "size": 195562149,
+      "md5": "6f566b95326052fcb84573b0e5f1fca0",
+      "sha256": "fa744dbefb700509a3905f1f2f768541f71368846681ffa4083a590fe2b467d8"
+    }
+  ],
+  "seed": 627,
+  "python": "3.12.16",
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "cpu_count": 10,
+  "threads_per_model": 6,
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "optuna": "5.1.0",
+    "matplotlib": "3.11.2",
+    "snowballstemmer": "3.2.1",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  }
+}
